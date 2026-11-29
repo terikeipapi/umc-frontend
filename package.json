@@ -3,13 +3,19 @@
   "version": "1.0.0",
   "description": "",
   "type": "module",
+  "packageManager": "pnpm@12.6.0",
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "dev": "next dev --port 5173",
-    "build": "next build",
+    "build": "node scripts/check-deployment-env.mjs && next build",
     "start": "next start --port 5173",
     "preview": "next start --port 5173",
     "type-check": "tsc --noEmit",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "check:deployment": "node scripts/check-deployment-env.mjs --deployment",
+    "verify:deployment": "node scripts/verify-deployment-browser.mjs"
   },
   "keywords": [],
   "author": "",

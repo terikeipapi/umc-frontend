@@ -1,0 +1,94 @@
+{
+  "checkedAt": "2026-11-29T04:24:37.041Z",
+  "codeVerification": {
+    "environment": "isolated DB-free Nest application; supertest actual middleware requests",
+    "command": "npm.cmd test -- src/common/cors-config.spec.ts --reporter=json --outputFile=output/week10/cors-tests.json",
+    "tests": 18,
+    "passed": 18,
+    "failed": 0,
+    "success": true,
+    "assertions": [
+      {
+        "title": "CORS origin configuration defaults to the existing local origin only when the variable is omitted",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration trims comma-separated exact origins and removes duplicates",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration rejects unsafe or ambiguous origin configuration *",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration rejects unsafe or ambiguous origin configuration https://*.vercel.app",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration rejects unsafe or ambiguous origin configuration https://umcine.vercel.app/path",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration rejects unsafe or ambiguous origin configuration https://umcine.vercel.app/",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration rejects unsafe or ambiguous origin configuration https://umcine.vercel.app?secret=value",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration rejects unsafe or ambiguous origin configuration https://umcine.vercel.app#fragment",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration rejects unsafe or ambiguous origin configuration https://user:password@umcine.vercel.app",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration rejects unsafe or ambiguous origin configuration ftp://umcine.vercel.app",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration rejects unsafe or ambiguous origin configuration https:umcine.vercel.app",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration rejects unsafe or ambiguous origin configuration not-a-url",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration rejects unsafe or ambiguous origin configuration https://umcine.vercel.app,",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration rejects unsafe or ambiguous origin configuration ,https://umcine.vercel.app",
+        "status": "passed"
+      },
+      {
+        "title": "CORS origin configuration does not expose configuration credentials in validation errors",
+        "status": "passed"
+      },
+      {
+        "title": "configured Nest CORS middleware (no DB or running server) allows the configured deployment preflight including JSON and bearer headers",
+        "status": "passed"
+      },
+      {
+        "title": "configured Nest CORS middleware (no DB or running server) does not authorize another Vercel domain or a lookalike suffix",
+        "status": "passed"
+      },
+      {
+        "title": "configured Nest CORS middleware (no DB or running server) keeps local development allowed when no variable is configured",
+        "status": "passed"
+      }
+    ]
+  },
+  "existingRunningBackend": {
+    "restarted": false,
+    "deploymentVerified": false,
+    "requestedOrigin": "https://umcine-deployment.example",
+    "status": 204,
+    "allowOrigin": "http://localhost:5173",
+    "browserAllowsOrigin": false
+  },
+  "limitation": "Source code fix was verified in an isolated application only. The existing backend process was not restarted; its old CORS response remains. Set the actual deployment origin and restart/redeploy the backend before production verification."
+}

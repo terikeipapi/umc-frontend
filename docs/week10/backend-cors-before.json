@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-11-29T04:22:39.871Z",
+  "target": "http://localhost:3000/auth/login",
+  "scenario": "existing running backend before CORS allowlist update; no restart or DB operation",
+  "requestedOrigin": "https://umcine-deployment.example",
+  "status": 204,
+  "allowOrigin": "http://localhost:5173",
+  "allowMethods": "GET,POST,PATCH,DELETE,OPTIONS",
+  "vary": "Origin, Access-Control-Request-Headers",
+  "browserAllowsOrigin": false
+}

@@ -2,6 +2,12 @@
 
 TMDB API의 인기 영화 목록·검색·상세와 회원가입·로그인·회원정보 수정·찜·평점 기능을 제공하는 Next.js App Router 앱입니다.
 
+## 10주차: Vercel 배포와 최종 점검
+
+Node.js 24.x와 pnpm 12.6.0을 고정하고 Vercel 빌드에 환경변수 검사를 추가했습니다. `pnpm check:deployment`는 TMDB 인증과 공개 HTTPS 회원 API 주소를 확인합니다. 홈 제목은 “지금 인기 있는 영화”로 변경했습니다.
+
+[필수미션 수행 기록](docs/week10/MISSION.md), [제출 기록·검증 범위](docs/week10/SUBMISSION.md), [트러블슈팅 보고서](docs/week10/TROUBLESHOOTING.md)를 확인하세요. 실제 배포·공개 주소의 검증 상태는 제출 기록에 구분합니다. Vercel에는 GitHub 저장소 루트 `./`를 연결하고, 회원 API를 공개 HTTPS 서버로 준비한 뒤 백엔드 `CORS_ORIGINS`에 실제 프런트엔드 origin을 등록해야 합니다.
+
 ## 9주차: Next.js 마이그레이션
 
 Vite와 TanStack Router 구성을 Next.js로 옮겼습니다. `src/app`의 `page.tsx`·`layout.tsx`가 라우트를 구성하고 기존 URL을 유지합니다. 기존 `src/pages`는 Next.js의 Pages Router 예약 폴더와 충돌하지 않도록 `src/features`로 이동했습니다.

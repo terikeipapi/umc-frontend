@@ -1,0 +1,4 @@
+command: pnpm type-check
+exitCode: 0
+
+$ tsc --noEmit

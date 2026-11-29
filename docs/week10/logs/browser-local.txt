@@ -1,0 +1,18 @@
+command: node scripts/verify-deployment-browser.mjs --full
+exitCode: 0
+
+PASS 홈 문구와 실제 TMDB 인기 영화 렌더링
+PASS 페이지 이동 및 인기 영화 캐시 재사용
+PASS 1917 검색과 검색 URL 유지
+PASS 영화 상세 URL 직접 접근
+PASS 비로그인 보호 경로 차단 및 복귀 주소 유지
+PASS 회원 API 공개 조회 및 브라우저 CORS 연결
+PASS 격리된 시험 계정 회원가입·이메일 및 닉네임 중복 확인
+PASS 로그인 및 원래 보호 경로 복귀
+PASS 닉네임 수정과 새로고침 후 로그인·수정값 유지
+PASS 실제 API로 찜·평점·후기 등록 및 평점 수정
+PASS 마이페이지의 서버 찜 목록
+PASS 평점 삭제·찜 해제
+PASS 로그아웃·토큰 제거·보호 경로 재차단
+PASS 잘못된 영화 ID 오류 처리
+PASS 브라우저 실행·콘솔·네트워크 오류 0건

@@ -1,0 +1,92 @@
+{
+  "executedAt": "2026-11-29T04:23:52.793Z",
+  "timezone": "Asia/Seoul",
+  "target": "local",
+  "mode": "full",
+  "evidence": "Actual browser and TMDB/member HTTP requests; no fixtures",
+  "baseURL": "http://localhost:5173",
+  "apiURL": "http://localhost:3000",
+  "success": false,
+  "checks": [],
+  "screenshots": [],
+  "network": [
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+    "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+  ],
+  "pageErrors": [],
+  "failedRequests": [
+    {
+      "host": "api.themoviedb.org",
+      "path": "/3/movie/popular",
+      "reason": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "host": "api.themoviedb.org",
+      "path": "/3/movie/popular",
+      "reason": "net::ERR_NETWORK_ACCESS_DENIED"
+    }
+  ],
+  "cleanup": {
+    "members": 0,
+    "favorites": 0,
+    "ratings": 0,
+    "accountRetained": false
+  },
+  "failure": "locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('main article').first() to be visible\u001b[22m\n"
+}

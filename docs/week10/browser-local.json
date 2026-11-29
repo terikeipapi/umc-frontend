@@ -1,0 +1,1227 @@
+{
+  "executedAt": "2026-11-29T04:24:36.981Z",
+  "timezone": "Asia/Seoul",
+  "target": "local",
+  "mode": "full",
+  "evidence": "Actual browser and TMDB/member HTTP requests; no fixtures",
+  "baseURL": "http://localhost:5173",
+  "apiURL": "http://localhost:3000",
+  "success": true,
+  "checks": [
+    {
+      "name": "홈 문구와 실제 TMDB 인기 영화 렌더링",
+      "passed": true
+    },
+    {
+      "name": "페이지 이동 및 인기 영화 캐시 재사용",
+      "passed": true
+    },
+    {
+      "name": "1917 검색과 검색 URL 유지",
+      "passed": true
+    },
+    {
+      "name": "영화 상세 URL 직접 접근",
+      "passed": true
+    },
+    {
+      "name": "비로그인 보호 경로 차단 및 복귀 주소 유지",
+      "passed": true
+    },
+    {
+      "name": "회원 API 공개 조회 및 브라우저 CORS 연결",
+      "passed": true
+    },
+    {
+      "name": "격리된 시험 계정 회원가입·이메일 및 닉네임 중복 확인",
+      "passed": true
+    },
+    {
+      "name": "로그인 및 원래 보호 경로 복귀",
+      "passed": true
+    },
+    {
+      "name": "닉네임 수정과 새로고침 후 로그인·수정값 유지",
+      "passed": true
+    },
+    {
+      "name": "실제 API로 찜·평점·후기 등록 및 평점 수정",
+      "passed": true
+    },
+    {
+      "name": "마이페이지의 서버 찜 목록",
+      "passed": true
+    },
+    {
+      "name": "평점 삭제·찜 해제",
+      "passed": true
+    },
+    {
+      "name": "로그아웃·토큰 제거·보호 경로 재차단",
+      "passed": true
+    },
+    {
+      "name": "잘못된 영화 ID 오류 처리",
+      "passed": true
+    },
+    {
+      "name": "브라우저 실행·콘솔·네트워크 오류 0건",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "screenshots/local/01-popular-movies.png",
+    "screenshots/local/02-search.png",
+    "screenshots/local/03-detail-direct.png",
+    "screenshots/local/04-protected-route.png",
+    "screenshots/local/05-favorite-rating.png",
+    "screenshots/local/06-profile-favorites.png",
+    "screenshots/local/07-invalid-movie.png"
+  ],
+  "network": [
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "api.themoviedb.org",
+      "path": "/3/movie/popular",
+      "page": "1",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1726",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1300968",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1368337",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/969681",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1726",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1300968",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1368337",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/969681",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/801688",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1263337",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1003596",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1423191",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1400837",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1058424",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1741617",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1153576",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1507696",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1595124",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1765072",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1244523",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1551025",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1496696",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1616687",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "api.themoviedb.org",
+      "path": "/3/movie/popular",
+      "page": "2",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/101299",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1813355",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1538497",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1562642",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/656908",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1492566",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/70160",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1195803",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/131631",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1406492",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1294189",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1101412",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1228834",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1280115",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/755898",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/771",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/1339713",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "api.themoviedb.org",
+      "path": "/3/search/movie",
+      "page": "1",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/530915",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/547729",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/266532",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/530915",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "api.themoviedb.org",
+      "path": "/3/movie/530915",
+      "page": null,
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage/edit",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/email/[REDACTED]",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/email/[REDACTED]",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/nickname/[REDACTED]",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "host": "localhost:3000",
+      "path": "/members",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "host": "localhost:3000",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage/edit",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "host": "localhost:3000",
+      "path": "/members/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage/edit",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage/edit",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/favorites",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/favorites",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage/edit",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage/edit",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/530915",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "api.themoviedb.org",
+      "path": "/3/movie/530915",
+      "page": null,
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/favorites/530915",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/35/ratings",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "host": "localhost:3000",
+      "path": "/favorites",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/favorites/530915",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "host": "localhost:3000",
+      "path": "/ratings",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/35/ratings",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "host": "localhost:3000",
+      "path": "/ratings/25",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/35/ratings",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/35/ratings",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/favorites",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage/edit",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage/edit",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/530915",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "api.themoviedb.org",
+      "path": "/3/movie/530915",
+      "page": null,
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/favorites/530915",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/35/ratings",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "host": "localhost:3000",
+      "path": "/ratings/25",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/35/ratings",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/members/35/ratings",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "host": "localhost:3000",
+      "path": "/favorites/530915",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:3000",
+      "path": "/favorites",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/mypage",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/movies/abc",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "host": "localhost:5173",
+      "path": "/signup",
+      "status": 200
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "cleanup": {
+    "members": 1,
+    "favorites": 0,
+    "ratings": 0,
+    "accountRetained": false
+  },
+  "generatedMemberId": 35
+}

@@ -21,7 +21,7 @@ export function MovieListPage() {
 
   return (
     <main className="mx-auto w-[1200px] max-w-[calc(100%-48px)] pt-12 pb-20">
-      <h1 className="mb-8 text-[28px] leading-[1.3] font-bold">인기 영화</h1>
+      <h1 className="mb-8 text-[28px] leading-[1.3] font-bold">지금 인기 있는 영화</h1>
       <QueryActivity query={request} />
       {request.isPending && <RequestState title="인기 영화를 불러오고 있어요." loading />}
       {request.isError && request.data === undefined && <RequestState title="영화 목록을 불러오지 못했어요." description={getMovieErrorMessage(request.error)} onRetry={() => void request.refetch()} />}

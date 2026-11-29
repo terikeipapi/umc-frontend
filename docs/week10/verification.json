@@ -1,0 +1,46 @@
+{
+  "checkedDate": "2026-11-29",
+  "timezone": "Asia/Seoul",
+  "status": "awaiting-deployment-access-and-public-backend",
+  "productionUrl": null,
+  "deploymentVerified": false,
+  "frontend": {
+    "typeCheck": "passed",
+    "testsPassed": 80,
+    "build": "passed",
+    "packageManager": "pnpm@12.6.0",
+    "node": "24.x"
+  },
+  "localBrowser": {
+    "passed": 15,
+    "success": true,
+    "screenshots": 7,
+    "observedNetworkResponses": 188,
+    "consoleErrors": 0,
+    "runtimeErrors": 0,
+    "failedRequests": 0,
+    "cleanup": {
+      "members": 1,
+      "favorites": 0,
+      "ratings": 0,
+      "accountRetained": false
+    }
+  },
+  "backendCors": {
+    "testsPassed": 18,
+    "build": "passed",
+    "typeCheck": "passed",
+    "runningBackendRestarted": false,
+    "publicDeploymentVerified": false
+  },
+  "remaining": [
+    "Vercel account/project connection",
+    "Public HTTPS member API and database",
+    "Actual frontend origin CORS setting and backend redeployment",
+    "Git production branch deployment and Ready verification",
+    "Repeat real functionality checks at public URL"
+  ],
+  "documentLinkCheck": {
+    "missing": []
+  }
+}
